@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Il mio quaderno del lutto",
+  "short_name": "Quaderno del lutto IT",
+  "description": "Quaderno personale per attraversare il lutto.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2ed",
+  "theme_color": "#365b4a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
